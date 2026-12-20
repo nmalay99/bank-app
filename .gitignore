@@ -1,0 +1,38 @@
+# Build output
+target/
+build/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+!.vscode/settings.json
+
+# Java / Maven
+*.log
+hs_err_pid*
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.local.properties
+application-secret.properties
+application-local.properties
+
+# Scratch
+*.bak
+*.swp
+*~
